@@ -51,9 +51,9 @@ The following table lists the pin assignments identified from the project source
 | Peripheral | LPC2148 Pin | Function |
 |---|---|---|
 | LCD Data Lines | P0.8–P0.15 | D0–D7 |
-| LCD RS | P0.16 | Register Select |
-| LCD RW | P0.18 | Read/Write |
-| LCD EN | P0.17 | Enable |
+| LCD RS | P0.19 | Register Select |
+| LCD RW | P0.17 | Read/Write |
+| LCD EN | P0.18 | Enable |
 | TSOP1738 | P0.20 | IR Input |
 | RTC Edit Switch | P0.1 (EINT0) | RTC/Menu Interrupt |
 | Emergency Switch | P0.3 (EINT1) | Emergency Interrupt |
@@ -93,21 +93,17 @@ The following table lists the pin assignments identified from the project source
 
 | File Name | Description |
 |---|---|
-| `smartLabGuardian.c` | Main application, password verification, laboratory time checking, remote command handling and interrupt flag processing |
-| `check_password.c` | Password input and verification |
-| `RTC.c` / `RTC.h` | RTC initialization and time, date and day operations |
-| `set_time.c` / `set_time.h` | Initial RTC time/date setup and time display support |
+| `miniproject_main.c` | Main application, password verification, laboratory time checking, remote command handling and interrupt flag processing |
+| `rtc.c` / `rtc_defines.h` | RTC initialization and time, date and day operations |
 | `kpm2.c` / `kpm.h` | Keypad scanning and numeric/password input |
 | `kpm_defines.h` | Keypad-related macro definitions |
 | `lcd.c` / `lcd.h` | LCD initialization and display functions |
 | `lcd_defines.h` | LCD command and pin definitions |
 | `tsop.c` / `tsop.h` | TSOP input handling and RC5 frame decoding |
-| `ext_interrupts_2.c` / `ext_interrupts.h` | EINT0 and EINT1 configuration and interrupt service routines |
-| `emergency_mode.c` | Emergency output and LCD indication |
-| `main_menu.c` / `main_menu.h` | RTC and device-time configuration menu |
+| `interrupt.c` / `interrupt.h` / `interrupt_function.c` | EINT0 and EINT1 configuration and interrupt service routines |
 | `delay.c` / `delay.h` | Software delay functions |
 | `defines.h` | GPIO bit and byte manipulation macros |
-| `types.h` | User-defined data type definitions |
+| `type.h` | User-defined data type definitions |
 
 Make sure the filenames and capitalization exactly match the files added to your Keil project and GitHub repository.
 
