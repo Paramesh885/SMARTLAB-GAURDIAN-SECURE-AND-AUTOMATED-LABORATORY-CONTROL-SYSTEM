@@ -54,6 +54,7 @@ The following table lists the pin assignments identified from the project source
 | LCD RS | P0.19 | Register Select |
 | LCD RW | P0.17 | Read/Write |
 | LCD EN | P0.18 | Enable |
+| KPM | P1.24-p1.31 | Keypad |
 | TSOP1738 | P0.20 | IR Input |
 | RTC Edit Switch | P0.1 (EINT0) | RTC/Menu Interrupt |
 | Emergency Switch | P0.3 (EINT1) | Emergency Interrupt |
@@ -145,12 +146,9 @@ SmartLab-Guardian/
 │   ├── rtc_edit.jpg
 │   └── emergency.jpg
 │
-├── smartLabGuardian.c
-├── check_password.c
-├── RTC.c
-├── RTC.h
-├── set_time.c
-├── set_time.h
+├── miniproject_main.c
+├── rtc.c
+├── rtc_defines.h
 ├── kpm2.c
 ├── kpm.h
 ├── kpm_defines.h
@@ -159,15 +157,13 @@ SmartLab-Guardian/
 ├── lcd_defines.h
 ├── tsop.c
 ├── tsop.h
-├── ext_interrupts_2.c
-├── ext_interrupts.h
-├── emergency_mode.c
-├── main_menu.c
-├── main_menu.h
+├── interrupt.c
+├── interrupt.h
+├── interrupt_function.c
 ├── delay.c
 ├── delay.h
 ├── defines.h
-└── types.h
+└── type.h
 ```
 
 ### 10.1 System Block Diagram
@@ -195,18 +191,6 @@ SmartLab-Guardian/
 **2. Correct Password**
 
 ![Correct Password](images/correct_pwd.jpeg)
-
-**3. Lab Access Granted**
-
-![Lab Access Granted](images/lab_access_granted.jpeg)
-
-**4. Wrong Password**
-
-![Wrong Password](images/wrong_pwd.jpeg)
-
-**5. Lab Access Denied**
-
-![Lab Access Denied](images/lab_access_denied.jpeg)
 
 ### 10.6 IR Remote Device Control
 
