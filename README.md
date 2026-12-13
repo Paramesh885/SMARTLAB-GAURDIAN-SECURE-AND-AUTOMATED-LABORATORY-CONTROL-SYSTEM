@@ -172,11 +172,11 @@ SmartLab-Guardian/
 
 ### 10.2 System Flowchart
 
-![System Flowchart](images/SmartLab_Flowchart.png)
+![System Flowchart](images/SmartLab_Flowchart.jpeg)
 
 ### 10.3 Proteus Simulation
 
-![Proteus Simulation](images/proteus.png)
+![Proteus Simulation](images/proteus.jpng)
 
 ### 10.4 RTC Display
 
